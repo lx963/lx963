@@ -1,4 +1,4 @@
-# Hi there, I'm lx963 👋
+# Hi there, I'm wei 👋
 
 > Exploring the intersection of Artificial Intelligence, Finance and Technology.
 
